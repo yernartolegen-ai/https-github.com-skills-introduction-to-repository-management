@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @yernartolegen-ai
+/src/backend/database.py      @yernartolegen-ai
+/src/backend/routers/auth.py  @yernartolegen-ai
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @yernartolegen-ai
